@@ -1258,6 +1258,7 @@
            lib-be
            models
            permissions
+           remote-sync
            search
            util
            xrays}}
@@ -1610,6 +1611,7 @@
            permissions
            premium-features
            query-processor
+           remote-sync
            search
            util
            warehouses}}
@@ -1753,6 +1755,7 @@
            premium-features
            query-permissions
            query-processor
+           remote-sync
            util
            warehouses
            enterprise/impersonation}}
