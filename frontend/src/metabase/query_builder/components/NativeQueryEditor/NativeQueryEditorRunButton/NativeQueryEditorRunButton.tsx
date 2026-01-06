@@ -1,7 +1,7 @@
 import { t } from "ttag";
 
 import { METAKEY } from "metabase/lib/browser";
-import RunButtonWithTooltip from "metabase/query_builder/components/RunButtonWithTooltip";
+import { RunButtonWithTooltip } from "metabase/query_builder/components/RunButtonWithTooltip";
 
 import S from "./NativeQueryEditorRunButton.module.css";
 

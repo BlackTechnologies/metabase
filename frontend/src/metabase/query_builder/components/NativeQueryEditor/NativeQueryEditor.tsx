@@ -481,8 +481,7 @@ const NativeQueryEditorWrapper = forwardRef<
   );
 });
 
-// eslint-disable-next-line import/no-default-export -- deprecated usage
-export default _.compose(
+export const NativeQueryEditor = _.compose(
   Databases.loadList({ loadingAndErrorWrapper: false }),
   Snippets.loadList({ loadingAndErrorWrapper: false }),
   SnippetCollections.loadList({ loadingAndErrorWrapper: false }),
