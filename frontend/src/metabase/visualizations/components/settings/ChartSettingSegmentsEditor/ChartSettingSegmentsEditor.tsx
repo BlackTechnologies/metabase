@@ -1,7 +1,7 @@
 import { t } from "ttag";
 import _ from "underscore";
 
-// import Button from "metabase/common/components/Button";
+// import { Button } from "metabase/common/components/Button";
 import { ColorSelector } from "metabase/common/components/ColorSelector";
 import CS from "metabase/css/core/index.css";
 import { color } from "metabase/lib/colors";

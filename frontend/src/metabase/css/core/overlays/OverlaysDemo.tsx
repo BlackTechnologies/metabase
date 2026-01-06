@@ -9,11 +9,11 @@ import _ from "underscore";
 
 import { BulkActionBarPortal } from "metabase/common/components/BulkActionBar/BulkActionBar";
 import { EntityPickerModal } from "metabase/common/components/EntityPicker";
-import LegacyModal from "metabase/common/components/Modal";
-import ModalContent from "metabase/common/components/ModalContent";
-import LegacySelect, { Option } from "metabase/common/components/Select";
+import { Modal as LegacyModal } from "metabase/common/components/Modal";
+import { ModalContent } from "metabase/common/components/ModalContent";
+import { Option, Select } from "metabase/common/components/Select";
 import { Sidesheet } from "metabase/common/components/Sidesheet";
-import Toaster from "metabase/common/components/Toaster";
+import { Toaster } from "metabase/common/components/Toaster";
 import { UndoListOverlay } from "metabase/common/components/UndoListing";
 import {
   Box,
@@ -140,10 +140,10 @@ const _Launchers = ({
           }
           defaultValue={"1"}
         />
-        <LegacySelect defaultValue="1" data-testid="LegacySelect">
+        <Select defaultValue="1" data-testid="LegacySelect">
           <Option value="1">Legacy Select option 1</Option>
           <Option value="2">Legacy Select option 2</Option>
-        </LegacySelect>
+        </Select>
       </LauncherGroup>
       <LauncherGroup title="Toasts">
         <Button onClick={() => setUndoCount((c) => c + 1)}>

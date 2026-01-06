@@ -2,7 +2,7 @@ import type { CSSProperties, ComponentProps, Key, ReactNode } from "react";
 
 import { BrowserCrumbs } from "metabase/common/components/BrowserCrumbs";
 import { Grid, GridItem } from "metabase/common/components/Grid";
-import Link from "metabase/common/components/Link";
+import { Link } from "metabase/common/components/Link";
 import { PaginationControls } from "metabase/common/components/PaginationControls";
 import CS from "metabase/css/core/index.css";
 import {

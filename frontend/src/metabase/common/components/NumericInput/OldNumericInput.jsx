@@ -17,4 +17,4 @@ const NumericInput = ({ value, onChange, ...props }) => (
   />
 );
 
-export default NumericInput;
+export { NumericInput };

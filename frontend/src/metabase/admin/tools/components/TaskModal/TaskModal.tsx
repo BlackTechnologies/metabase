@@ -6,7 +6,7 @@ import { useGetTaskQuery } from "metabase/api";
 import { CodeEditor } from "metabase/common/components/CodeEditor";
 import { CopyButton } from "metabase/common/components/CopyButton";
 import { LoadingAndErrorWrapper } from "metabase/common/components/LoadingAndErrorWrapper";
-import ModalContent from "metabase/common/components/ModalContent";
+import { ModalContent } from "metabase/common/components/ModalContent";
 import { openSaveDialog } from "metabase/lib/dom";
 import { Box, Button, Flex, Icon } from "metabase/ui";
 import type { Task } from "metabase-types/api";
