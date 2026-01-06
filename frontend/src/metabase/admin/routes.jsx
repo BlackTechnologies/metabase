@@ -64,7 +64,7 @@ import {
   createTenantsRouteGuard,
 } from "./utils";
 
-const getRoutes = (store, CanAccessSettings, IsAdmin) => (
+export const getRoutes = (store, CanAccessSettings, IsAdmin) => (
   <Route path="/admin" component={CanAccessSettings}>
     <Route component={AdminApp}>
       <IndexRoute component={RedirectToAllowedSettings} />
@@ -309,5 +309,3 @@ const getRoutes = (store, CanAccessSettings, IsAdmin) => (
     </Route>
   </Route>
 );
-
-export { getRoutes };
