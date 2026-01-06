@@ -142,7 +142,7 @@ interface NativeQueryEditorState {
   isCollapsing: boolean;
 }
 
-class NativeQueryEditor extends Component<Props, NativeQueryEditorState> {
+class NativeQueryEditorInner extends Component<Props, NativeQueryEditorState> {
   resizeBox = createRef<HTMLDivElement & ResizableBox>();
   editor = createRef<CodeMirrorEditorRef>();
 
@@ -472,7 +472,7 @@ const NativeQueryEditorWrapper = forwardRef<
   }, [dispatch, isNativeEditorOpen, screenSize]);
 
   return (
-    <NativeQueryEditor
+    <NativeQueryEditorInner
       runQuery={runQuery}
       toggleEditor={toggleEditor}
       {...props}
