@@ -64,4 +64,4 @@ const SegmentListApp = _.compose(
   connect(null, { setArchived: Segments.actions.setArchived }),
 )(SegmentListAppInner);
 
-export default SegmentListApp;
+export { SegmentListApp };
