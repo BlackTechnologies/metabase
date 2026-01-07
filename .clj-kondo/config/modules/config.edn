@@ -1258,7 +1258,6 @@
            lib
            lib-be
            models
-           permissions
            search
            util
            xrays}}
