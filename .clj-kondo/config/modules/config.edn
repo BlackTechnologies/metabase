@@ -1380,6 +1380,7 @@
            config
            permissions
            premium-features
+           request
            settings
            util}}
 
