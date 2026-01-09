@@ -259,7 +259,7 @@
          slack-connect-client-secret "test-secret"
          slack-connect-authentication-mode "link-only"
          slack-connect-user-provisioning-enabled false]
-        (mt/with-temp [:model/User user {:email "test@example.com"}]
+        (mt/with-temp [:model/User user {:email "link-only-no-session@example.com"}]
           (with-redefs [oidc.discovery/discover-oidc-configuration
                         (fn [_issuer] slack-discovery-doc)
                         oidc.state/validate-oidc-callback
@@ -278,7 +278,7 @@
                            :claims {:sub "U12345678"
                                     :iss "https://slack.com"
                                     :aud "test-client-id"
-                                    :email "test@example.com"}})]
+                                    :email "link-only-no-session@example.com"}})]
             (let [initial-session-count (t2/count :model/Session :user_id (:id user))
                   request {:code "test-code"
                            :state "test-state"
