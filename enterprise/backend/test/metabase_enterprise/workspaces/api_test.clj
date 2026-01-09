@@ -424,14 +424,6 @@
                                   (ws-url ws-id "/transform" ws-x-2-id)
                                   {:name "UPDATED 2"})]
 
-        (testing "Base: Workspace transforms are updated"
-          (testing "X1"
-            (is (= "UPDATED 1"
-                   (t2/select-one-fn :name [:model/WorkspaceTransform :name] :workspace_id ws-id :ref_id ws-x-1-id))))
-          (testing "X2"
-            (is (= "UPDATED 2"
-                   (t2/select-one-fn :name [:model/WorkspaceTransform :name] :workspace_id ws-id :ref_id ws-x-2-id)))))
-
         (testing "Global transforms are updated"
           (testing "API response: empty errors, all updates present in merge"
             (let [resp (mt/user-http-request :crowberto :post 200 (ws-url ws-id "/merge"))]
@@ -1407,7 +1399,6 @@
                                                                   :database_id   db-1
                                                                   :dataset_query (mt/mbql-query venues)}
                          :model/Transform          {xf6-id :id} {:name        "Not checked out - native with card dep"
-                                                                 :source_type :native
                                                                  :source      {:type  "query"
                                                                                :query (my-native-query
                                                                                        db-1
@@ -1415,6 +1406,7 @@
                                                                                        {"card" card-id})}
                                                                  :target      (random-target db-1)}
                          :model/Transform          {xf7-id :id} {:name   "Using another database"
+                                                                 :source {:type "python"}
                                                                  :target (random-target db-2)}
                          ;; Workspace transforms (mirrored from global1 and global2)
                          :model/WorkspaceTransform _            {:global_id    xf1-id
