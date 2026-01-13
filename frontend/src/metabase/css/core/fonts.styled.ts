@@ -6,70 +6,70 @@ export const defaultFontFiles = ({ baseUrl = "./" } = {}) => {
   const basePath = `${localInstanceUrl}app/fonts`;
 
   return css`
-    /* lato-regular - latin */
+    /* /!* lato-regular - latin *!/
     @font-face {
       font-family: Lato;
       font-style: normal;
       font-weight: 400;
-      src: url("${basePath}/Lato/lato-v16-latin-regular.eot"); /* IE9 Compat Modes */
+      src: url("${basePath}/Lato/lato-v16-latin-regular.eot"); /!* IE9 Compat Modes *!/
       src:
         local("Lato Regular"),
         local("Lato-Regular"),
         url("${basePath}/Lato/lato-v16-latin-regular.eot?#iefix")
           format("embedded-opentype"),
-        /* IE6-IE8 */ url("${basePath}/Lato/lato-v16-latin-regular.woff2")
+        /!* IE6-IE8 *!/ url("${basePath}/Lato/lato-v16-latin-regular.woff2")
           format("woff2"),
-        /* Super Modern Browsers */
+        /!* Super Modern Browsers *!/
           url("${basePath}/Lato/lato-v16-latin-regular.woff") format("woff"),
-        /* Modern Browsers */ url("${basePath}/Lato/lato-v16-latin-regular.ttf")
+        /!* Modern Browsers *!/ url("${basePath}/Lato/lato-v16-latin-regular.ttf")
           format("truetype"),
-        /* Safari, Android, iOS */
-          url("${basePath}/Lato/lato-v16-latin-regular.svg#Lato") format("svg"); /* Legacy iOS */
+        /!* Safari, Android, iOS *!/
+          url("${basePath}/Lato/lato-v16-latin-regular.svg#Lato") format("svg"); /!* Legacy iOS *!/
     }
 
-    /* lato-700 - latin */
+    /!* lato-700 - latin *!/
     @font-face {
       font-family: Lato;
       font-style: normal;
       font-weight: 700;
-      src: url("${basePath}/Lato/lato-v16-latin-700.eot"); /* IE9 Compat Modes */
+      src: url("${basePath}/Lato/lato-v16-latin-700.eot"); /!* IE9 Compat Modes *!/
       src:
         local("Lato Bold"),
         local("Lato-Bold"),
         url("${basePath}/Lato/lato-v16-latin-700.eot?#iefix")
           format("embedded-opentype"),
-        /* IE6-IE8 */ url("${basePath}/Lato/lato-v16-latin-700.woff2")
+        /!* IE6-IE8 *!/ url("${basePath}/Lato/lato-v16-latin-700.woff2")
           format("woff2"),
-        /* Super Modern Browsers */
+        /!* Super Modern Browsers *!/
           url("${basePath}/Lato/lato-v16-latin-700.woff") format("woff"),
-        /* Modern Browsers */ url("${basePath}/Lato/lato-v16-latin-700.ttf")
+        /!* Modern Browsers *!/ url("${basePath}/Lato/lato-v16-latin-700.ttf")
           format("truetype"),
-        /* Safari, Android, iOS */
-          url("${basePath}/Lato/lato-v16-latin-700.svg#Lato") format("svg"); /* Legacy iOS */
+        /!* Safari, Android, iOS *!/
+          url("${basePath}/Lato/lato-v16-latin-700.svg#Lato") format("svg"); /!* Legacy iOS *!/
     }
 
-    /* lato-900 - latin */
+    /!* lato-900 - latin *!/
     @font-face {
       font-family: Lato;
       font-style: normal;
       font-weight: 900;
-      src: url("${basePath}/Lato/lato-v16-latin-900.eot"); /* IE9 Compat Modes */
+      src: url("${basePath}/Lato/lato-v16-latin-900.eot"); /!* IE9 Compat Modes *!/
       src:
         local("Lato Black"),
         local("Lato-Black"),
         url("${basePath}/Lato/lato-v16-latin-900.eot?#iefix")
           format("embedded-opentype"),
-        /* IE6-IE8 */ url("${basePath}/Lato/lato-v16-latin-900.woff2")
+        /!* IE6-IE8 *!/ url("${basePath}/Lato/lato-v16-latin-900.woff2")
           format("woff2"),
-        /* Super Modern Browsers */
+        /!* Super Modern Browsers *!/
           url("${basePath}/Lato/lato-v16-latin-900.woff") format("woff"),
-        /* Modern Browsers */ url("${basePath}/Lato/lato-v16-latin-900.ttf")
+        /!* Modern Browsers *!/ url("${basePath}/Lato/lato-v16-latin-900.ttf")
           format("truetype"),
-        /* Safari, Android, iOS */
-          url("${basePath}/Lato/lato-v16-latin-900.svg#Lato") format("svg"); /* Legacy iOS */
+        /!* Safari, Android, iOS *!/
+          url("${basePath}/Lato/lato-v16-latin-900.svg#Lato") format("svg"); /!* Legacy iOS *!/
     }
 
-    /* PT Serif 400 */
+    /!* PT Serif 400 *!/
     @font-face {
       font-family: "PT Serif";
       src:
@@ -81,7 +81,7 @@ export const defaultFontFiles = ({ baseUrl = "./" } = {}) => {
       font-display: swap;
     }
 
-    /* PT Serif 700 */
+    /!* PT Serif 700 *!/
     @font-face {
       font-family: "PT Serif";
       src:
@@ -93,7 +93,7 @@ export const defaultFontFiles = ({ baseUrl = "./" } = {}) => {
       font-display: swap;
     }
 
-    /* Merriweather-400 */
+    /!* Merriweather-400 *!/
     @font-face {
       font-family: Merriweather;
       src:
@@ -106,7 +106,7 @@ export const defaultFontFiles = ({ baseUrl = "./" } = {}) => {
       font-display: swap;
     }
 
-    /* Merriweather-700 */
+    /!* Merriweather-700 *!/
     @font-face {
       font-family: Merriweather;
       src:
@@ -118,7 +118,7 @@ export const defaultFontFiles = ({ baseUrl = "./" } = {}) => {
       font-display: swap;
     }
 
-    /* Merriweather-400 */
+    /!* Merriweather-400 *!/
     @font-face {
       font-family: Merriweather;
       src:
@@ -596,6 +596,71 @@ export const defaultFontFiles = ({ baseUrl = "./" } = {}) => {
         local("Inter-Black"),
         url("${basePath}/Inter/Inter-Black.woff2") format("woff2");
       font-weight: 900;
+      font-style: normal;
+      font-display: swap;
+    }*/
+
+    /* Comfortaa - Light */
+    @font-face {
+      font-family: Comfortaa;
+      src:
+        local("Comfortaa Light"),
+        local("Comfortaa-Light"),
+        url("${basePath}/Comfortaa/static/Comfortaa-Light.ttf")
+          format("truetype");
+      font-weight: 300;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    /* Comfortaa - Regular */
+    @font-face {
+      font-family: Comfortaa;
+      src:
+        local("Comfortaa Regular"),
+        local("Comfortaa-Regular"),
+        url("${basePath}/Comfortaa/static/Comfortaa-Regular.ttf")
+          format("truetype");
+      font-weight: normal;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    /* Comfortaa - Medium */
+    @font-face {
+      font-family: Comfortaa;
+      src:
+        local("Comfortaa Medium"),
+        local("Comfortaa-Medium"),
+        url("${basePath}/Comfortaa/static/Comfortaa-Medium.ttf")
+          format("truetype");
+      font-weight: 500;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    /* Comfortaa - SemiBold */
+    @font-face {
+      font-family: Comfortaa;
+      src:
+        local("Comfortaa SemiBold"),
+        local("Comfortaa-SemiBold"),
+        url("${basePath}/Comfortaa/static/Comfortaa-SemiBold.ttf")
+          format("truetype");
+      font-weight: 600;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    /* Comfortaa - Bold */
+    @font-face {
+      font-family: Comfortaa;
+      src:
+        local("Comfortaa Bold"),
+        local("Comfortaa-Bold"),
+        url("${basePath}/Comfortaa/static/Comfortaa-Bold.ttf")
+          format("truetype");
+      font-weight: bold;
       font-style: normal;
       font-display: swap;
     }

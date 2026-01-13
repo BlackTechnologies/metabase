@@ -14,10 +14,9 @@ import { getMetabaseCssVariables } from "metabase/styled-components/theme/css-va
 import { useMantineTheme } from "metabase/ui";
 import { saveDomImageStyles } from "metabase/visualizations/lib/image-exports";
 
-import { getFont, getFontFiles } from "../../selectors";
+import { getFontFiles } from "../../selectors";
 
 export const GlobalStyles = (): JSX.Element => {
-  const font = useSelector(getFont);
   const fontFiles = useSelector(getFontFiles);
 
   const sitePath = getSitePath();
@@ -31,7 +30,7 @@ export const GlobalStyles = (): JSX.Element => {
     return css`
       ${cssVariables}
       :root {
-        --mb-default-font-family: "${font}";
+        --mb-default-font-family: "Comfortaa";
       }
 
       ${defaultFontFiles({ baseUrl: sitePath })}
@@ -57,7 +56,7 @@ export const GlobalStyles = (): JSX.Element => {
 
       ${baseStyle}
     `;
-  }, [cssVariables, font, sitePath, fontFiles, colorScheme]);
+  }, [cssVariables, sitePath, fontFiles, colorScheme]);
 
   return <Global styles={styles} />;
 };
